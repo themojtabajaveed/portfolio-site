@@ -70,16 +70,21 @@
           <span class="eyebrow">Projects</span>
           <div class="split">
             <article class="panel">
-              <h3>Scout - supplier and AI API research agent (private repo)</h3>
+              <h3>Scout - supplier and AI API research agent</h3>
               <p>
                 Opens supplier web pages in a browser, has Gemini extract prices
                 and delivery terms, and shows each fact with a quote and source
                 link. Facts it cannot find stay marked unknown. Runs through a
                 local web interface. Checked on three UK supplier sites, and
-                through the interface on one; 199 offline tests pass. A scoped
+                through the interface on one; 505 offline tests pass (2 browser tests skipped). A scoped
                 prototype: matching delivery charges to order conditions is not
                 reliable yet, and AI API price research is tested on sample
                 data only.
+              </p>
+              <p>
+                <a class="textlink" href="https://github.com/themojtabajaveed/scott-supplier-comparison"
+                  >Source on GitHub ↗</a
+                >
               </p>
             </article>
             <article class="panel">
@@ -91,22 +96,32 @@
                 evaluation harness and a review queue, on a FastAPI and
                 PostgreSQL backend with tenant isolation and an audit log. On a
                 small fictional set, one prompt fix corrected mislabelled
-                supplier invoices (3 of 3).
+                supplier invoices (3 of 3). 1,622 tests pass (6 expected
+                failures) on the last recorded run.
               </p>
               <p>
                 <a class="textlink" href="https://docsdue.uk">docsdue.uk ↗</a
                 ><br /><a class="textlink" href="/missing-docs-agent/"
                   >Missing-Docs Agent evaluation ↗</a
+                ><br /><a class="textlink" href="https://github.com/themojtabajaveed/docsdue-missing-docs-agent"
+                  >Source on GitHub ↗</a
                 >
               </p>
             </article>
-          </div>
-        </div>
-      </section>
-      <section class="section" id="also">
-        <div class="wrap">
-          <span class="eyebrow">Also built (private repos, descriptions only)</span>
-          <div class="split">
+                      <article class="panel">
+              <h3>DocsDue MCP - read-only MCP server</h3>
+              <p>
+                A small read-only MCP server where the model reads and claims,
+                and deterministic code checks every quoted claim. 40 tests, and
+                a quote-check evaluation that lists every miss. Synthetic data
+                only.
+              </p>
+              <p>
+                <a class="textlink" href="https://github.com/themojtabajaveed/docsdue-mcp"
+                  >Source on GitHub ↗</a
+                >
+              </p>
+            </article>
             <article class="panel">
               <h3>OnboardCheck</h3>
               <p>
@@ -114,12 +129,22 @@
                 sanctions list into a reviewer evidence pack. Demo mode,
                 invented clients.
               </p>
+              <p>
+                <a class="textlink" href="https://github.com/themojtabajaveed/onboardcheck-client-checks"
+                  >Source on GitHub ↗</a
+                >
+              </p>
             </article>
             <article class="panel">
               <h3>BidDue</h3>
               <p>
                 Scores UK public tenders against a rubric; optional AI answers
-                must quote the tender text. Dry run only.
+                must quote the tender text. Dry run only. 507 tests.
+              </p>
+              <p>
+                <a class="textlink" href="https://github.com/themojtabajaveed/biddue-tender-triage"
+                  >Source on GitHub ↗</a
+                >
               </p>
             </article>
           </div>
