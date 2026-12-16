@@ -6,154 +6,423 @@
     <title>Mojtaba Javeed Siddiqui | AI Automation Engineer</title>
     <meta
       name="description"
-      content="AI agent prototypes for research and document checking, with evidence, human review and evaluation."
+      content="AI automation that quotes its evidence, checks it in plain code, and stops for a person. Six working prototypes, each with a screenshot from the product and a proof line from its repository."
     />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="styles.css" />
     <meta property="og:title" content="Mojtaba Javeed Siddiqui | AI Automation Engineer" />
     <meta
       property="og:description"
-      content="AI agent prototypes for research and document checking, with evidence, human review and evaluation."
+      content="AI automation that quotes its evidence, checks it in plain code, and stops for a person. Six working prototypes."
     />
     <meta property="og:type" content="website" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <nav aria-label="Main navigation">
-      <div class="wrap nav">
-        <a class="wordmark" href="/">Mojtaba Javeed Siddiqui</a>
-        <div class="navlinks">
-          <a class="secondary" href="#projects">Projects</a
-          ><a class="btn" href="mailto:mojtaba.javeed@gmail.com">Email</a>
-        </div>
+
+    <header class="masthead">
+      <div class="wrap masthead-inner">
+        <a class="wordmark" href="index.html">Mojtaba Javeed Siddiqui</a>
+        <a class="masthead-link" href="mailto:mojtaba.javeed@gmail.com">mojtaba.javeed@gmail.com</a>
       </div>
-    </nav>
+    </header>
+
     <main id="main">
-      <header class="hero wrap">
-        <div class="hero-grid">
-          <div>
-            <span class="eyebrow">AI Automation Engineer</span>
-            <h1>Mojtaba Javeed Siddiqui</h1>
-            <p>Hyderabad, India (remote)</p>
-            <p>
-              I build AI agent prototypes for research and document checking:
-              extraction with evidence, rule checks, human review and
-              evaluation. I direct the design, prompts and review rules, and
-              build with AI coding tools, then test the result.
-            </p>
-            <div class="actions">
-              <a class="btn" href="mailto:mojtaba.javeed@gmail.com"
-                >mojtaba.javeed@gmail.com</a
-              ><a class="textlink" href="https://www.linkedin.com/in/themojtabajaveed"
-                >LinkedIn ↗</a
-              ><a class="textlink" href="https://github.com/themojtabajaveed"
-                >GitHub ↗</a
-              >
+      <section class="hero wrap">
+        <div class="hero-head">
+          <img
+            class="portrait"
+            src="profile.jpg"
+            width="88"
+            height="88"
+            alt=""
+            aria-hidden="true"
+            fetchpriority="high"
+          />
+          <p class="kicker">AI Automation Engineer, Hyderabad, India</p>
+        </div>
+        <h1>Mojtaba Javeed Siddiqui</h1>
+        <p class="lede">
+          AI automation that quotes its evidence, checks it in plain code, and stops for a person.
+        </p>
+        <p class="sub">
+          Six working prototypes. Each case states what the tool refuses to do, and every proof line
+          is copied from that project's own repository.
+        </p>
+
+        <nav class="strip" aria-label="Cases">
+          <a href="#citebench"><span class="strip-num">01</span>CiteBench</a>
+          <a href="#docsdue"><span class="strip-num">02</span>DocsDue</a>
+          <a href="#docsdue-mcp"><span class="strip-num">03</span>DocsDue MCP</a>
+          <a href="#scout"><span class="strip-num">04</span>Scout</a>
+          <a href="#onboardcheck"><span class="strip-num">05</span>OnboardCheck</a>
+          <a href="#biddue"><span class="strip-num">06</span>BidDue</a>
+        </nav>
+      </section>
+
+      <section class="cases wrap" aria-label="Case studies">
+        <article class="case" id="citebench">
+          <div class="case-head">
+            <span class="num">01</span>
+            <h2>CiteBench</h2>
+            <span class="meta">first commit 7 December, last 10 December 2026</span>
+          </div>
+          <div class="case-body">
+            <figure class="case-shot shot-citebench">
+              <picture>
+                <source media="(max-width: 899px)" srcset="shots/citebench-390.webp" />
+                <img
+                  src="shots/citebench-1280.webp"
+                  width="1056"
+                  height="1430"
+                  loading="lazy"
+                  decoding="async"
+                  alt="The demo's verdict panel: Entailed, SUPPORTS, 100 percent coverage of the claim's content words, the best matching sentence with claim words highlighted, and the seven rules in order."
+                />
+              </picture>
+              <figcaption>
+                Verdict panel of the live demo, captured 16 December 2026. The rules run in the
+                browser and nothing leaves the page.
+              </figcaption>
+            </figure>
+            <div class="case-text">
+              <p class="what">
+                A labelled benchmark of 767 Indian case citations in three splits, with an open
+                verifier that resolves each citation and quotes the paragraph it relies on. The
+                labels follow where each item came from: 16 citations a court itself found
+                fake, 200 real citations pre-labelled, and 551 synthetic by construction. The
+                grounding and entailment rules run offline with no model in the path, and the
+                browser demo runs the same rules.
+              </p>
+              <p class="refuses">
+                <span class="label">Refuses to</span>call a passage supporting when the rules do not
+                show it.
+              </p>
+              <ul class="proof">
+                <li>767 items</li>
+                <li>16 found fake by a court itself</li>
+                <li>200 real citations pre-labelled</li>
+                <li>551 synthetic by construction</li>
+                <li>3 splits</li>
+                <li>315 conformance cases</li>
+                <li>real items CC BY 4.0</li>
+              </ul>
+              <p class="links">
+                <a class="check" href="https://themojtabajaveed.github.io/citebench-in/"
+                  >Open the demo <span class="tag">runs now</span></a
+                >
+                <a class="source" href="https://github.com/themojtabajaveed/citebench-in"
+                  >Source</a
+                >
+              </p>
             </div>
           </div>
-          <figure class="portrait">
-            <img
-              src="/profile.jpg"
-              width="320"
-              height="400"
-              alt="Mojtaba Javeed Siddiqui"
-              fetchpriority="high"
-            />
-            <figcaption>
-              <strong>Mojtaba Javeed Siddiqui</strong><br />Hyderabad, India<br />AI
-              Automation Engineer
-            </figcaption>
-          </figure>
-        </div>
-      </header>
-      <section class="section" id="projects">
-        <div class="wrap">
-          <span class="eyebrow">Projects</span>
-          <div class="split">
-            <article class="panel">
-              <h3>Scout - supplier and AI API research agent</h3>
-              <p>
-                Opens supplier web pages in a browser, has Gemini extract prices
-                and delivery terms, and shows each fact with a quote and source
-                link. Facts it cannot find stay marked unknown. Runs through a
-                local web interface. Checked on three UK supplier sites, and
-                through the interface on one; 505 offline tests pass (2 browser tests skipped). A scoped
-                prototype: matching delivery charges to order conditions is not
-                reliable yet, and AI API price research is tested on sample
-                data only.
-              </p>
-              <p>
-                <a class="textlink" href="https://github.com/themojtabajaveed/scott-supplier-comparison"
-                  >Source on GitHub ↗</a
-                >
-              </p>
-            </article>
-            <article class="panel">
-              <h3>DocsDue - UK accountancy AI agent (demo at docsdue.uk, made-up data)</h3>
-              <p>
-                Reads invoices, receipts and bank statements, flags missing
-                documents and drafts a chase message for staff to review. It
-                sends nothing. Gemini extraction with rule-based checks, an
-                evaluation harness and a review queue, on a FastAPI and
-                PostgreSQL backend with tenant isolation and an audit log. On a
-                small fictional set, one prompt fix corrected mislabelled
-                supplier invoices (3 of 3). 1,622 tests pass (6 expected
-                failures) on the last recorded run.
-              </p>
-              <p>
-                <a class="textlink" href="https://docsdue.uk">docsdue.uk ↗</a
-                ><br /><a class="textlink" href="/missing-docs-agent/"
-                  >Missing-Docs Agent evaluation ↗</a
-                ><br /><a class="textlink" href="https://github.com/themojtabajaveed/docsdue-missing-docs-agent"
-                  >Source on GitHub ↗</a
-                >
-              </p>
-            </article>
-                      <article class="panel">
-              <h3>DocsDue MCP - read-only MCP server</h3>
-              <p>
-                A small read-only MCP server where the model reads and claims,
-                and deterministic code checks every quoted claim. 40 tests, and
-                a quote-check evaluation that lists every miss. Synthetic data
-                only.
-              </p>
-              <p>
-                <a class="textlink" href="https://github.com/themojtabajaveed/docsdue-mcp"
-                  >Source on GitHub ↗</a
-                >
-              </p>
-            </article>
-            <article class="panel">
-              <h3>OnboardCheck</h3>
-              <p>
-                Pulls Companies House data and screens owners against the UK
-                sanctions list into a reviewer evidence pack. Demo mode,
-                invented clients.
-              </p>
-              <p>
-                <a class="textlink" href="https://github.com/themojtabajaveed/onboardcheck-client-checks"
-                  >Source on GitHub ↗</a
-                >
-              </p>
-            </article>
-            <article class="panel">
-              <h3>BidDue</h3>
-              <p>
-                Scores UK public tenders against a rubric; optional AI answers
-                must quote the tender text. Dry run only. 507 tests.
-              </p>
-              <p>
-                <a class="textlink" href="https://github.com/themojtabajaveed/biddue-tender-triage"
-                  >Source on GitHub ↗</a
-                >
-              </p>
-            </article>
+        </article>
+
+        <article class="case" id="docsdue">
+          <div class="case-head">
+            <span class="num">02</span>
+            <h2>DocsDue</h2>
+            <span class="meta">first commit 3 October, last 15 December 2026</span>
           </div>
-        </div>
+          <div class="case-body">
+            <figure class="case-shot shot-docsdue">
+              <picture>
+                <source media="(max-width: 899px)" srcset="shots/docsdue-390.webp" />
+                <img
+                  src="shots/docsdue-1280.webp"
+                  width="1280"
+                  height="1125"
+                  loading="lazy"
+                  decoding="async"
+                  alt="The review queue: 21 jobs, a sample data banner, the job list with each client and its state, and the Merewood Design evidence decision naming the requested period and the source file."
+                />
+              </picture>
+              <figcaption>
+                Review queue, sample data. The banner reads "Interactive demo using sample data.
+                Changes reset. No real documents or emails."
+              </figcaption>
+            </figure>
+            <div class="case-text">
+              <p class="what">
+                Works out which documents a client has not yet sent for a job, shows the evidence
+                behind each finding, and drafts a chase message. The checklist is plain Python over
+                versioned templates, and the model only extracts values, each of which must be quoted
+                from the document's own text.
+              </p>
+              <p class="refuses">
+                <span class="label">Refuses to</span>send email. The chase module has no send
+                function, and an approved draft is handed to the person's own mail app.
+              </p>
+              <ul class="proof">
+                <li><a href="https://github.com/themojtabajaveed/missing-docs-agent/actions/workflows/ci.yml">1622 passed, 6 xfailed on CI</a></li>
+                <li>synthetic clients and documents</li>
+                <li>review queue with a proof chain</li>
+              </ul>
+              <p class="links">
+                <a class="check" href="https://docsdue.uk"
+                  >Open the demo <span class="tag">runs now</span></a
+                >
+                <a class="source" href="https://github.com/themojtabajaveed/missing-docs-agent"
+                  >Source</a
+                >
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="docsdue-mcp">
+          <div class="case-head">
+            <span class="num">03</span>
+            <h2>DocsDue MCP</h2>
+            <span class="meta">first commit 1 December, last 9 December 2026</span>
+          </div>
+          <div class="case-body">
+            <figure class="case-shot shot-docsdue-mcp">
+              <picture>
+                <source media="(max-width: 899px)" srcset="shots/docsdue-mcp-390.webp" />
+                <img
+                  src="shots/docsdue-mcp-1280.webp"
+                  width="1220"
+                  height="505"
+                  loading="lazy"
+                  decoding="async"
+                  alt="A chat client using the server: the answer line reading The total on dev-001 is GBP 1,812.13, and under it the Quote checked bullet giving Total GBP: 1812.13."
+                />
+              </picture>
+              <figcaption>
+                Detail crop of a frame from docs/demo.mp4, a 41 second recording of a chat client
+                using the server on the synthetic demo data. This is the check_quote answer line and
+                the first bullet under it; the full frame also carries the question typed into the
+                chat and the remaining bullets, including the document summary.
+              </figcaption>
+            </figure>
+            <div class="case-text">
+              <p class="what">
+                A read-only MCP server with four tools over the DocsDue data, so a model can ask what
+                a job is missing and check a quoted total. Every result carries a typed schema and is
+                marked synthetic and not tax advice.
+              </p>
+              <p class="refuses">
+                <span class="label">Refuses to</span>read a file it cannot parse as text, the same
+                way DocsDue would refuse it.
+              </p>
+              <ul class="proof">
+                <li>43 tests</li>
+                <li>synthetic jobs and documents</li>
+                <li>four tools, read only</li>
+              </ul>
+              <p class="links">
+                <a
+                  class="check"
+                  href="https://github.com/themojtabajaveed/docsdue-mcp/blob/main/tests/test_check_quote.py"
+                  >tests/test_check_quote.py <span class="tag">named test</span></a
+                >
+                <a class="source" href="https://github.com/themojtabajaveed/docsdue-mcp">Source</a>
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="scout">
+          <div class="case-head">
+            <span class="num">04</span>
+            <h2>Scout</h2>
+            <span class="meta">first commit 26 November, last 16 December 2026</span>
+          </div>
+          <div class="case-body">
+            <figure class="case-shot shot-scout">
+              <picture>
+                <source media="(max-width: 899px)" srcset="shots/scott-390.webp" />
+                <img
+                  src="shots/scott-1280.webp"
+                  width="1280"
+                  height="920"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Scout with the VAT unknown case selected: a chip reading VAT unknown: no ranking, with the line ranking refused under it."
+                />
+              </picture>
+              <figcaption>
+                Detail crop of Scout refusing to rank when the VAT basis is unknown: the chip naming
+                the case, with the refusal line under it. The full frame also carries the synthetic
+                data banner across the top, the rest of the case chips to the left, the two invented
+                mills, and the two quoted totals it shows instead of a winner.
+              </figcaption>
+            </figure>
+            <div class="case-text">
+              <p class="what">
+                Compares the delivered cost of one fixed order across suppliers and shows every price
+                with the quote it came from. The demo runs on invented mills only, with no live
+                supplier calls.
+              </p>
+              <p class="refuses">
+                <span class="label">Refuses to</span>rank when the evidence does not support a
+                ranking: a mixed VAT basis, conflicting prices or an unmet minimum order produce
+                totals and a reason, not a winner.
+              </p>
+              <ul class="proof">
+                <li>505 passed, 2 skipped</li>
+                <li>invented suppliers, no live prices</li>
+                <li>delivered cost of one fixed order</li>
+              </ul>
+              <p class="links">
+                <a
+                  class="check"
+                  href="https://github.com/themojtabajaveed/scott-supplier-comparison/blob/main/tests/test_comparison.py"
+                  >tests/test_comparison.py <span class="tag">named test</span></a
+                >
+                <a class="source" href="https://github.com/themojtabajaveed/scott-supplier-comparison"
+                  >Source</a
+                >
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="onboardcheck">
+          <div class="case-head">
+            <span class="num">05</span>
+            <h2>OnboardCheck</h2>
+            <span class="meta">first and last commit 5 December 2026</span>
+          </div>
+          <div class="case-body">
+            <figure class="case-shot shot-onboardcheck">
+              <picture>
+                <source media="(max-width: 899px)" srcset="shots/onboardcheck-390.webp" />
+                <img
+                  src="shots/onboardcheck-1280.webp"
+                  width="1200"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                  alt="A risk flags table in a printable evidence pack: one rule at weight 50, resolved to no flag at 0 points, with the source it was fetched from."
+                />
+              </picture>
+              <figcaption>
+                Detail crop of the risk flags table: one rule, weight 50, resolved to no flag at 0
+                points. The full frame carries the SAMPLE DATA banner across the top, which states
+                that every company, person and sanctions entry on the screen is invented, and the Why
+                and Source columns for the rest of the pack.
+              </figcaption>
+            </figure>
+            <div class="case-text">
+              <p class="what">
+                Pulls the Companies House record, screens the company, its officers and its persons
+                with significant control against the UK Sanctions List, and produces a printable
+                evidence pack. Every flag carries its source and the time it was fetched.
+              </p>
+              <p class="refuses">
+                <span class="label">Refuses to</span>turn a flag into a verdict: the points are a
+                prompt for review, and a reviewer decision is recorded beside every flag.
+              </p>
+              <ul class="proof">
+                <li>96% line coverage on Postgres 16</li>
+                <li>invented companies and sanctions list</li>
+                <li>printable evidence pack</li>
+              </ul>
+              <p class="links">
+                <a
+                  class="check"
+                  href="https://github.com/themojtabajaveed/onboardcheck-client-checks/blob/main/tests/test_evidence.py"
+                  >tests/test_evidence.py <span class="tag">named test</span></a
+                >
+                <a class="source" href="https://github.com/themojtabajaveed/onboardcheck-client-checks"
+                  >Source</a
+                >
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="biddue">
+          <div class="case-head">
+            <span class="num">06</span>
+            <h2>BidDue</h2>
+            <span class="meta">first commit 5 December, last 9 December 2026</span>
+          </div>
+          <div class="case-body">
+            <figure class="case-shot shot-biddue">
+              <picture>
+                <source media="(max-width: 899px)" srcset="shots/biddue-390.webp" />
+                <img
+                  src="shots/biddue-1280.webp"
+                  width="1280"
+                  height="1093"
+                  loading="lazy"
+                  decoding="async"
+                  alt="One digest entry: the Why block, each weight with the reason it was given, and the notice text the score is quoted from."
+                />
+              </picture>
+              <figcaption>
+                Detail crop of one digest entry: the Why block, each weight with the reason it was
+                given, then the notice text the score is quoted from. The longer reasons run past the
+                right edge of this crop; the full frame also carries the score, buyer, value and
+                deadline above them.
+              </figcaption>
+            </figure>
+            <div class="case-text">
+              <p class="what">
+                Scores UK public tenders against a written rubric and explains every point, with the
+                notice text quoted under each score. It runs as a dry run over recorded notices and
+                sends nothing.
+              </p>
+              <p class="refuses">
+                <span class="label">Refuses to</span>run live unless the owner switches it on and
+                sets a plan file.
+              </p>
+              <ul class="proof">
+                <li>521 passed, 7 skipped</li>
+                <li>invented firm and bid picks</li>
+                <li>97% statement coverage</li>
+              </ul>
+              <p class="links">
+                <a
+                  class="check"
+                  href="https://github.com/themojtabajaveed/biddue-tender-triage/blob/main/tests/test_dry_run_only.py"
+                  >tests/test_dry_run_only.py <span class="tag">named test</span></a
+                >
+                <a class="source" href="https://github.com/themojtabajaveed/biddue-tender-triage"
+                  >Source</a
+                >
+              </p>
+            </div>
+          </div>
+        </article>
       </section>
-      <footer class="wrap footer">
-        <p>Mojtaba Javeed Siddiqui, Hyderabad, India.</p>
-        <a href="https://github.com/themojtabajaveed">GitHub profile ↗</a>
-      </footer>
+
+      <section class="contact wrap" id="contact">
+        <h2>Contact</h2>
+        <p class="contact-lede">
+          I build these prototypes end to end: prompts, rules, review flow, tests and the evidence
+          that backs each claim.
+        </p>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:mojtaba.javeed@gmail.com">mojtaba.javeed@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+919699651506">+91 96996 51506</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/themojtabajaveed">linkedin.com/in/themojtabajaveed</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/themojtabajaveed">github.com/themojtabajaveed</a>
+          </li>
+        </ul>
+      </section>
     </main>
+
+    <footer class="footer wrap">
+      <p>Mojtaba Javeed Siddiqui, Hyderabad, India.</p>
+      <p class="footer-note">
+        Every screenshot on this page comes from the product it names, and every proof line is copied
+        from that project's own repository.
+      </p>
+    </footer>
   </body>
 </html>
